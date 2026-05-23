@@ -1,0 +1,6 @@
+ #installs whichevr package u give 
+# in terminal type "pip install -r requirements.txt"
+#if u do "pip freeze > requirements.txt" This saves all installed packages into a file.
+requests
+pandas
+matplotlib
